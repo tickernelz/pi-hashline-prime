@@ -1,0 +1,3 @@
+- `read`: call before `replace` when you need fresh anchors for a file.
+- `read`: call again after an edit when you need anchors you do not have. The post-edit diff after replace/insert and the anchored rows after grep already carry fresh anchors for the changed range.
+- `read`: on an image it attaches the picture to the tool result, so look at the attachment rather than re-reading. If the result says inline viewing is UNAVAILABLE, that is final for this host; use the `attach_image` skill with the absolute path instead.
